@@ -1,0 +1,56 @@
+# Virtual environments
+venv/
+.venv/
+env/
+.env
+
+# Playwright
+playwright_profile/
+test-results/
+playwright-report/
+blob-report/
+playwright/.cache/
+
+# Debug and temporary files
+google_debug_page_*.html
+*.png
+google_debug_page_*.png
+*.log
+
+# Transient state
+sent_emails.txt
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Data files (optional, but good to keep out of repo if they are large or sensitive)
+# collabhive_catalog.pdf
+# all_*.csv
+# influencers_sample.csv
+# delhi_ncr_influencers.csv
+
+# IDEs
+.vscode/
+.idea/
+.project
+.pydevproject
+.settings/
